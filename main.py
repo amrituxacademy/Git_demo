@@ -1,6 +1,6 @@
-import math_helper
+from math_helper import double, square
 
 print ("Hello, World!")
 print ("This is a sample Python script.")
-print (math_helper.double(5))
-print (math_helper.square(5))
+print (double(5))
+print (square(5))
